@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expo Técnica 2 - Concordia</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+ <!-- Header -->
+<header>
+  <h1 class="fw-bold">Expo Técnica 2</h1>
+  <p class="lead">4 y 5 de Septiembre - Escuela Técnica 2 "Independencia"</p>
+  <div id="contador" class="contador"></div>
+</header>
+
+<!-- Carrusel -->
+<section class="carousel-section">
+  <div id="expoCarousel" class="carousel slide h-100" data-bs-ride="carousel">
+    <div class="carousel-inner h-100">
+      <div class="carousel-item active">
+        <img src="images/1.jpeg" alt="Expo Imagen 1">
+      </div>
+      <div class="carousel-item">
+        <img src="images/2.jpg" alt="Expo Imagen 2">
+      </div>
+      <div class="carousel-item">
+        <img src="images/3.jpeg" alt="Expo Imagen 3">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#expoCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#expoCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!-- Contacto + Mapa -->
+<section class="contacto-section">
+  <!-- Columna izquierda -->
+  <div class="contacto-info">
+    <h2>Contacto</h2>
+    <p><strong>Dirección:</strong> Alberdi 223, Concordia, Entre Ríos</p>
+    <p><strong>Teléfono:</strong> (0345) 421-1234</p>
+    <p><strong>Email:</strong> contacto@tecnica2.edu.ar</p>
+    <div class="social-icons mt-3">
+      <a href="#" class="btn btn-primary me-2">Facebook</a>
+      <a href="#" class="btn btn-info me-2 text-white">Twitter</a>
+      <a href="#" class="btn btn-danger">Instagram</a>
+    </div>
+  </div>
+
+  <!-- Columna derecha -->
+  <div class="contacto-mapa">
+    <iframe  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3409.792746921389!2d-58.01968268484704!3d-31.39223698141247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95adf9b72cb4cd33%3A0x57b99b8a78e46253!2sAlberdi%20223%2C%20E3200%20Concordia%2C%20Entre%20R%C3%ADos!5e0!3m2!1ses!2sar!4v1693587293659!5m2!1ses!2sar" 
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="text-center p-3 bg-dark text-white">
+    <p> 2025 Escuela Técnica 2 "Independencia" - Concordia</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
